@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "org.bumblebeex.modelstatus",
+        "Name": "AI Model Status",
+        "Description": "Track custom AI models and API keys; shows whether each model is active, rate limited or out of quota.",
+        "Icon": "network-server",
+        "Version": "1.9",
+        "License": "MIT"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

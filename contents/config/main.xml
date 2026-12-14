@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- JSON array of {name, provider, baseUrl, modelId, apiKey} -->
+    <entry name="models" type="String">
+      <default>[]</default>
+    </entry>
+    <!-- JSON array of {name, provider, baseUrl, apiKey}: keys saved once,
+         referenced by models through their keyName -->
+    <entry name="savedKeys" type="String">
+      <default>[]</default>
+    </entry>
+    <!-- last known {name: {state, detail, lastChecked}} so the panel is
+         correct immediately after plasmashell restarts -->
+    <entry name="statusCache" type="String">
+      <default>{}</default>
+    </entry>
+    <!-- {name: [{t: epoch ms, s: state}, ...]} one entry per finished check,
+         drives the per-model history bar -->
+    <entry name="history" type="String">
+      <default>{}</default>
+    </entry>
+    <entry name="autoRefresh" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="refreshMinutes" type="Int">
+      <default>10</default>
+    </entry>
+    <!-- custom check interval: used instead of refreshMinutes when
+         useCustomTimer is true. Unit: 0 = seconds, 1 = minutes, 2 = hours -->
+    <entry name="useCustomTimer" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="customTimerValue" type="Int">
+      <default>10</default>
+    </entry>
+    <entry name="customTimerUnit" type="Int">
+      <default>1</default>
+    </entry>
+    <!-- use customIcon as the panel icon instead of the status icon -->
+    <entry name="useCustomIcon" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="customIcon" type="String">
+      <default>network-server</default>
+    </entry>
+    <!-- size of the popup window, in pixels -->
+    <entry name="popupWidth" type="Int">
+      <default>470</default>
+      <min>400</min>
+      <max>1400</max>
+    </entry>
+    <entry name="popupHeight" type="Int">
+      <default>460</default>
+      <min>360</min>
+      <max>1200</max>
+    </entry>
+  </group>
+</kcfg>
