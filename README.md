@@ -4,7 +4,7 @@ A KDE Plasma 6 widget that tells you at a glance whether your AI models are work
 
 Add your own models and API keys, and the widget pings each one on a timer. The panel icon shows the worst status across all of them, and a popup shows every model with a history bar.
 
-![screenshot](https://github.com/user/repo/blob/main/screenshot.jpg)
+![screenshot](screenshot.jpg)
 
 
 ## Features
